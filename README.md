@@ -1,4 +1,4 @@
-# OpenRouter (openrouter)
+# OpenRouter
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,180 +66,185 @@
 
 OpenRouter is an API platform that provides unified access to multiple AI language models through a single interface. OpenRouter acts as a "router" or gateway that lets developers and applications access dozens of different AI models from various providers through one standardized API, rather than having to integrate with each provider separately.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/openrouter/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/openrouter/refs/heads/main/apis.yml)
+**Areas:** Artificial Intelligence · Gateways · LLM · Router
 
-## Scope
+## OpenRouter on APIs.io
 
-- **Position:** Consuming
-- **Access:** 3rd-Party
+Everything profiled for OpenRouter is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/openrouter/](https://apis.io/providers/openrouter/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (7)
 
-- Artificial Intelligence
-- Gateway
-- Large Language Models
-- Router
+- [OpenRouter Completions API](https://apis.io/apis/openrouter/openrouter-completions-api/) — Legacy completions endpoint.
+- [OpenRouter Credits API](https://apis.io/apis/openrouter/openrouter-credits-api/) — Account credit balance and usage.
+- [OpenRouter Generation API](https://apis.io/apis/openrouter/openrouter-generation-api/) — Query stats and usage for completed generations.
+- [OpenRouter Keys API](https://apis.io/apis/openrouter/openrouter-keys-api/) — Provisioning and management of API keys.
+- [OpenRouter Models API](https://apis.io/apis/openrouter/openrouter-models-api/) — Discover available models and their endpoints.
+- [OpenRouter Providers API](https://apis.io/apis/openrouter/openrouter-providers-api/) — List supported providers.
+- [OpenRouter Chat Completions API](https://apis.io/apis/openrouter/openrouter-chat-completions-api/) — Chat completion endpoints (OpenAI-compatible).
 
-## Timestamps
+### Published properties
 
-- **Created:** 2025-08-19T00:00:00.000Z
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### MCP servers (1)
 
-### OpenRouter
+Model Context Protocol servers that expose the API to agents.
 
-OpenRouter provides unified access to hundreds of AI models through a single API endpoint. It implements the OpenAI API specification for chat completions, allowing developers to use any model with the same request and response format. Better prices, better uptime, no subscription.
+- [openrouter](https://apis.io/servers/openrouter/openrouter/)
 
-- **Human URL:** [https://openrouter.ai/](https://openrouter.ai/)
-- **Base URL:** `https://openrouter.ai/api/v1`
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- Artificial Intelligence
-- Gateway
-- Large Language Models
-- Router
+- [Openrouter Agentic Access](https://apis.io/agentic-access/openrouter/openrouter-agentic-access/)
 
-#### Properties
+#### JSON Schema (6)
 
-- [Documentation](https://openrouter.ai/)
-- [Documentation](https://openrouter.ai/docs/api/reference/overview)
-- [OpenAPI](https://openrouter.ai/openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/openrouter/refs/heads/main/openapi/openrouter-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [JSON Schema](https://raw.githubusercontent.com/api-evangelist/openrouter/refs/heads/main/json-schema/openrouter-chat-message-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [J S O N L D Context](https://raw.githubusercontent.com/api-evangelist/openrouter/refs/heads/main/json-ld/openrouter-context.jsonld)
-- [Postman Collection](collections/openrouter.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/openrouter.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+The data models the API reads and writes.
 
-### OpenRouter Chat Completions API
+- [OpenRouter Chat Message](https://apis.io/schemas/openrouter/openrouter-chat-message/)
+- [ChatCompletionRequest](https://apis.io/schemas/openrouter/openrouter-chatcompletionrequest/)
+- [ChatCompletionResponse](https://apis.io/schemas/openrouter/openrouter-chatcompletionresponse/)
+- [ChatMessage](https://apis.io/schemas/openrouter/openrouter-chatmessage/)
+- [CompletionRequest](https://apis.io/schemas/openrouter/openrouter-completionrequest/)
+- [ModelList](https://apis.io/schemas/openrouter/openrouter-modellist/)
 
-The Chat Completions API is the primary endpoint for generating model responses. It supports text and image inputs, streaming via Server-Sent Events, tool and function calling, structured outputs, and provider routing across 400+ AI models from 60+ providers through a single standardized interface at /api/v1/chat/completions.
+#### JSON Structure (1)
 
-- **Human URL:** [https://openrouter.ai/docs/api/reference/overview](https://openrouter.ai/docs/api/reference/overview)
-- **Base URL:** `https://openrouter.ai/api/v1`
+Data models expressed in JSON Structure.
 
-#### Tags
+- [Openrouter Structure](https://apis.io/json-structure/openrouter/openrouter-structure/)
 
-- Chat
-- Completions
-- Large Language Models
+#### JSON-LD (1)
 
-#### Properties
+Linked-data contexts for the provider's vocabulary.
 
-- [Documentation](https://openrouter.ai/docs/api/reference/overview)
-- [Documentation](https://openrouter.ai/docs/api/reference/parameters)
-- [Documentation](https://openrouter.ai/docs/api/reference/streaming)
-- [OpenAPI](https://openrouter.ai/openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/openrouter.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/openrouter.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Openrouter Context](https://apis.io/jsonld/openrouter/openrouter-context/)
 
-### OpenRouter Models API
+#### Vocabulary (1)
 
-The Models API allows developers to list and discover all available AI models and their properties, including pricing, context lengths, supported features, and provider information. Endpoints include listing all models and listing all endpoints for a specific model.
+The provider's domain terms, defined.
 
-- **Human URL:** [https://openrouter.ai/docs/api/api-reference/models/get-models](https://openrouter.ai/docs/api/api-reference/models/get-models)
-- **Base URL:** `https://openrouter.ai/api/v1`
+- [OpenRouter Domain Vocabulary](https://apis.io/vocabularies/openrouter/openrouter-vocabulary/)
 
-#### Tags
+#### Collections (15)
 
-- Discovery
-- Models
+Postman and Open Collection request collections.
 
-#### Properties
+- [OpenRouter API](https://apis.io/collections/openrouter/open-openrouter/)
+- [OpenRouter Chat API](https://apis.io/collections/openrouter/open-openrouter-chat-api/)
+- [OpenRouter Chat Completions API](https://apis.io/collections/openrouter/open-openrouter-completions-api/)
+- [OpenRouter Chat Credits API](https://apis.io/collections/openrouter/open-openrouter-credits-api/)
+- [OpenRouter Chat Generation API](https://apis.io/collections/openrouter/open-openrouter-generation-api/)
+- [OpenRouter Chat Keys API](https://apis.io/collections/openrouter/open-openrouter-keys-api/)
+- [OpenRouter Chat Models API](https://apis.io/collections/openrouter/open-openrouter-models-api/)
+- [OpenRouter Chat Providers API](https://apis.io/collections/openrouter/open-openrouter-providers-api/)
+- [OpenRouter Chat API](https://apis.io/collections/openrouter/postman-openrouter-chat-api/)
+- [OpenRouter Chat Completions API](https://apis.io/collections/openrouter/postman-openrouter-completions-api/)
+- [OpenRouter Chat Credits API](https://apis.io/collections/openrouter/postman-openrouter-credits-api/)
+- [OpenRouter Chat Generation API](https://apis.io/collections/openrouter/postman-openrouter-generation-api/)
+- [OpenRouter Chat Keys API](https://apis.io/collections/openrouter/postman-openrouter-keys-api/)
+- [OpenRouter Chat Models API](https://apis.io/collections/openrouter/postman-openrouter-models-api/)
+- [OpenRouter Chat Providers API](https://apis.io/collections/openrouter/postman-openrouter-providers-api/)
 
-- [Documentation](https://openrouter.ai/docs/api/api-reference/models/get-models)
-- [Documentation](https://openrouter.ai/docs/guides/overview/models)
-- [OpenAPI](https://openrouter.ai/openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/openrouter.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/openrouter.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Governance rules (1)
 
-### OpenRouter Generation API
+Spectral rulesets for the provider's contracts.
 
-The Generation API allows querying for generation statistics and historical usage data, including token counts, cost calculations, cached token tracking, and reasoning token counts for completed requests via the /api/v1/generation endpoint.
+- [OpenRouter — jsonschema rules](https://apis.io/rules/openrouter/openrouter-jsonschema-spectral-rules/)
 
-- **Human URL:** [https://openrouter.ai/docs/api/reference/overview](https://openrouter.ai/docs/api/reference/overview)
-- **Base URL:** `https://openrouter.ai/api/v1`
+#### Security (3)
 
-#### Tags
+Authentication, trust centre, and vulnerability disclosure.
 
-- Generation
-- Stats
-- Usage
+- [Openrouter Authentication](https://apis.io/security/openrouter/openrouter-authentication/)
+- [Openrouter Domain Security](https://apis.io/security/openrouter/openrouter-domain-security/)
+- [Openrouter Trust Center](https://apis.io/security/openrouter/openrouter-trust-center/)
 
-#### Properties
+#### Plans and pricing (1)
 
-- [Documentation](https://openrouter.ai/docs/api/reference/overview)
-- [OpenAPI](https://openrouter.ai/openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/openrouter.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/openrouter.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Published plans, tiers and prices.
 
-### OpenRouter Keys Management API
+- [Openrouter Plans Pricing](https://apis.io/plans/openrouter/openrouter-plans-pricing/)
 
-The Keys Management API enables programmatic creation, rotation, and management of OpenRouter API keys. Common use cases include SaaS applications that automatically create unique keys for each customer, key rotation for security compliance, and usage monitoring with automatic key disabling when limits are exceeded.
+#### Rate limits (1)
 
-- **Human URL:** [https://openrouter.ai/docs/guides/overview/auth/provisioning-api-keys](https://openrouter.ai/docs/guides/overview/auth/provisioning-api-keys)
-- **Base URL:** `https://openrouter.ai/api/v1`
+Published request limits.
 
-#### Tags
+- [Openrouter Rate Limits](https://apis.io/rate-limits/openrouter/openrouter-rate-limits/)
 
-- API Keys
-- Management
-- Provisioning
+#### FinOps (1)
 
-#### Properties
+What the API costs to run, by operation.
 
-- [Documentation](https://openrouter.ai/docs/guides/overview/auth/provisioning-api-keys)
-- [Documentation](https://openrouter.ai/docs/guides/overview/auth/management-api-keys)
-- [OpenAPI](https://openrouter.ai/openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/openrouter.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/openrouter.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Openrouter Finops](https://apis.io/finops/openrouter/openrouter-finops/)
 
-## Common Properties
+## Where to find this API
 
-- [LinkedIn](https://www.linkedin.com/company/openrouter)
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://openrouter.ai/)
-- [Models](https://openrouter.ai/models)
-- [Status Page](https://status.openrouter.ai/)
-- [Getting Started](https://openrouter.ai/docs/quickstart)
-- [F A Q](https://openrouter.ai/docs/faq)
-- [Pricing](https://openrouter.ai/models?fmt=table)
-- [Privacy Policy](https://openrouter.ai/privacy)
-- [Terms of Service](https://openrouter.ai/terms)
-- [Portal](https://openrouter.ai/docs)
 - [Documentation](https://openrouter.ai/docs/api/reference/overview)
-- [Authentication](https://openrouter.ai/docs/api/reference/authentication)
-- [Rate Limits](https://openrouter.ai/docs/api/reference/limits)
-- [Errors](https://openrouter.ai/docs/api/reference/errors-and-debugging)
-- [Documentation](https://openrouter.ai/docs/api/reference/streaming)
-- [OpenAPI](https://openrouter.ai/openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [OpenAPI](https://openrouter.ai/openapi.yaml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Pricing](https://openrouter.ai/pricing)
+- [Getting started](https://openrouter.ai/docs/quickstart)
+- [Pricing](https://openrouter.ai/models?fmt=table)
 - [Support](https://openrouter.ai/support)
 - [Blog](https://openrouter.ai/announcements)
-- [Discord](https://discord.com/invite/openrouter)
-- [GitHub Organization](https://github.com/OpenRouterTeam)
-- [GitHub Repository](https://github.com/OpenRouterTeam/typescript-sdk)
-- [GitHub Repository](https://github.com/OpenRouterTeam/python-sdk)
-- [S D Ks](https://openrouter.ai/docs/sdks/typescript/overview)
-- [S D Ks](https://openrouter.ai/docs/sdks/python/overview)
-- [Integrations](https://openrouter.ai/docs/guides/community/frameworks-and-integrations-overview)
-- [Documentation](https://openrouter.ai/docs/guides/community/openai-sdk)
-- [Documentation](https://openrouter.ai/docs/guides/routing/provider-selection)
-- [Documentation](https://openrouter.ai/docs/guides/features/tool-calling)
-- [Documentation](https://openrouter.ai/docs/guides/features/structured-outputs)
-- [Documentation](https://openrouter.ai/docs/guides/features/model-routing)
-- [Documentation](https://openrouter.ai/docs/guides/features/guardrails)
-- [Documentation](https://openrouter.ai/docs/guides/features/zdr)
-- [Documentation](https://openrouter.ai/docs/guides/features/plugins/web-search)
-- [Documentation](https://openrouter.ai/docs/guides/overview/auth/byok)
-- [Documentation](https://openrouter.ai/docs/guides/guides/for-providers)
-- [A P I Keys](https://openrouter.ai/settings/keys)
-- [Documentation](https://openrouter.ai/docs/guides/overview/principles)
-- [Features](undefined)
-- [L L Ms Txt](https://openrouter.ai/llms.txt)
+- [Terms of service](https://openrouter.ai/terms)
+- [Privacy policy](https://openrouter.ai/privacy)
+- [GitHub](https://github.com/OpenRouterTeam)
+- [Status](https://status.openrouter.ai/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 47.2** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.7 |
+| Contract quality | 61.0 |
+| Contract governance | 9.8 |
+| Operational transparency | 28.9 |
+| Developer ergonomics | 48.8 |
+| Access clarity | 47.4 |
+
+**Agent readiness 46.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | verified |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 27.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/openrouter/](https://apis.io/providers/openrouter/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for OpenRouter: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/openrouter/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
