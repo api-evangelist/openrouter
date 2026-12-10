@@ -66,13 +66,13 @@
 
 OpenRouter is an API platform that provides unified access to multiple AI language models through a single interface. OpenRouter acts as a "router" or gateway that lets developers and applications access dozens of different AI models from various providers through one standardized API, rather than having to integrate with each provider separately.
 
-**Areas:** Artificial Intelligence · Gateways · LLM · Router
+**Areas:** Artificial Intelligence · Gateways · LLM · Router · AI Platform · Multi‑Model API · Developer Tools · Data Guardrails - Artificial Intelligence - Gateways - LLM - Router
 
 ## OpenRouter on APIs.io
 
 Everything profiled for OpenRouter is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/openrouter/](https://apis.io/providers/openrouter/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (44)
 
 - [OpenRouter Completions API](https://apis.io/apis/openrouter/openrouter-completions-api/) — Legacy completions endpoint.
 - [OpenRouter Credits API](https://apis.io/apis/openrouter/openrouter-credits-api/) — Account credit balance and usage.
@@ -80,11 +80,54 @@ Everything profiled for OpenRouter is published on APIs.io rather than in this r
 - [OpenRouter Keys API](https://apis.io/apis/openrouter/openrouter-keys-api/) — Provisioning and management of API keys.
 - [OpenRouter Models API](https://apis.io/apis/openrouter/openrouter-models-api/) — Discover available models and their endpoints.
 - [OpenRouter Providers API](https://apis.io/apis/openrouter/openrouter-providers-api/) — List supported providers.
+- [OpenRouter Alpha.decisions API](https://apis.io/apis/openrouter/openrouter-alpha-decisions-api/) — Alpha feature endpoints for Decisions requests
+- [OpenRouter Alpha.extractions API](https://apis.io/apis/openrouter/openrouter-alpha-extractions-api/) — Alpha feature endpoints for Extractions requests
+- [OpenRouter Analytics API](https://apis.io/apis/openrouter/openrouter-analytics-api/) — Analytics and usage endpoints
+- [OpenRouter Anthropic Messages API](https://apis.io/apis/openrouter/openrouter-anthropic-messages-api/) — Anthropic Messages endpoints
+- [OpenRouter API Keys API](https://apis.io/apis/openrouter/openrouter-api-keys-api/) — API key management endpoints
+- [OpenRouter Batch API](https://apis.io/apis/openrouter/openrouter-batch-api/) — Submit, list, poll, cancel, and delete asynchronous batches of inference requests. See https://openrouter.ai/docs/batch-quickstart.
+- [OpenRouter Benchmarks API](https://apis.io/apis/openrouter/openrouter-benchmarks-api/) — Benchmarks endpoints
+- [OpenRouter Beta.responses API](https://apis.io/apis/openrouter/openrouter-beta-responses-api/) — Deprecated alias of responses. Use responses instead; scheduled for removal (sunset date TBD).
+- [OpenRouter BYOK API](https://apis.io/apis/openrouter/openrouter-byok-api/) — BYOK endpoints
+- [OpenRouter Classifications API](https://apis.io/apis/openrouter/openrouter-classifications-api/) — Task classification market-share endpoints
+- [OpenRouter Containers API](https://apis.io/apis/openrouter/openrouter-containers-api/) — Containers endpoints
+- [OpenRouter Datasets API](https://apis.io/apis/openrouter/openrouter-datasets-api/) — Public OpenRouter usage datasets. Data returned by these endpoints is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse and…
+- [OpenRouter Embeddings API](https://apis.io/apis/openrouter/openrouter-embeddings-api/) — Text embedding endpoints
+- [OpenRouter End Users API](https://apis.io/apis/openrouter/openrouter-end-users-api/) — Deprecated alias of externalUsers. Use externalUsers instead; scheduled for removal (sunset date TBD).
+- [OpenRouter Endpoints API](https://apis.io/apis/openrouter/openrouter-endpoints-api/) — Endpoint information
+- [OpenRouter External Users API](https://apis.io/apis/openrouter/openrouter-external-users-api/) — External Users endpoints
+- [OpenRouter Files API](https://apis.io/apis/openrouter/openrouter-files-api/) — Files endpoints
+- [OpenRouter Generations API](https://apis.io/apis/openrouter/openrouter-generations-api/) — Generation history endpoints
+- [OpenRouter Guardrail Policies API](https://apis.io/apis/openrouter/openrouter-guardrail-policies-api/) — Guardrail Policies endpoints
+- [OpenRouter Guardrails API](https://apis.io/apis/openrouter/openrouter-guardrails-api/) — Guardrails endpoints
+- [OpenRouter Images API](https://apis.io/apis/openrouter/openrouter-images-api/) — Images endpoints
+- [OpenRouter OAuth API](https://apis.io/apis/openrouter/openrouter-oauth-api/) — OAuth authentication endpoints
+- [OpenRouter Observability API](https://apis.io/apis/openrouter/openrouter-observability-api/) — Observability endpoints
+- [OpenRouter Organization API](https://apis.io/apis/openrouter/openrouter-organization-api/) — Organization endpoints
+- [OpenRouter Presets API](https://apis.io/apis/openrouter/openrouter-presets-api/) — Presets endpoints
+- [OpenRouter Private Endpoints API](https://apis.io/apis/openrouter/openrouter-private-endpoints-api/) — Private Endpoints endpoints
+- [OpenRouter Private Providers API](https://apis.io/apis/openrouter/openrouter-private-providers-api/) — Private Providers endpoints
+- [OpenRouter Rerank API](https://apis.io/apis/openrouter/openrouter-rerank-api/) — Rerank endpoints
+- [OpenRouter Responses API](https://apis.io/apis/openrouter/openrouter-responses-api/) — OpenAI-compatible Responses API endpoints
+- [OpenRouter SCIM API](https://apis.io/apis/openrouter/openrouter-scim-api/) — Management endpoints for SCIM group-to-workspace mappings, authenticated with a management key. These are not the SCIM 2.0 connector endpoints for your…
+- [OpenRouter STT API](https://apis.io/apis/openrouter/openrouter-stt-api/) — Speech-to-text endpoints
+- [OpenRouter System One API](https://apis.io/apis/openrouter/openrouter-systemone-api/) — System One endpoints for models such as Jev, compatible with the TypeSafe SDKs. See https://openrouter.ai/docs/guides/community/typesafe-sdk.
+- [OpenRouter Tools API](https://apis.io/apis/openrouter/openrouter-tools-api/) — The catalog of server tools OpenRouter runs on behalf of a model: accepted `tools[].type` spellings per API format, engines and pricing, and which endpoints…
+- [OpenRouter TTS API](https://apis.io/apis/openrouter/openrouter-tts-api/) — Text-to-speech endpoints
+- [OpenRouter Vault API](https://apis.io/apis/openrouter/openrouter-vault-api/) — Store host-bound secrets for a workspace or for one intern. Scope is selected by the API key. Responses return metadata only, never secret values. See…
+- [OpenRouter Video Generation API](https://apis.io/apis/openrouter/openrouter-video-generation-api/) — Video Generation endpoints
+- [OpenRouter Workspaces API](https://apis.io/apis/openrouter/openrouter-workspaces-api/) — Workspaces endpoints
 - [OpenRouter Chat Completions API](https://apis.io/apis/openrouter/openrouter-chat-completions-api/) — Chat completion endpoints (OpenAI-compatible).
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Openrouter Webhooks](https://apis.io/asyncapis/openrouter/openrouter-webhooks/)
 
 #### MCP servers (1)
 
@@ -96,7 +139,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Openrouter Agentic Access](https://apis.io/agentic-access/openrouter/openrouter-agentic-access/)
+- [OpenRouter Agentic Access](https://apis.io/agentic-access/openrouter/openrouter-agentic-access/)
 
 #### JSON Schema (6)
 
@@ -113,7 +156,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Openrouter Structure](https://apis.io/json-structure/openrouter/openrouter-structure/)
+- [OpenRouter Structure](https://apis.io/json-structure/openrouter/openrouter-structure/)
 
 #### JSON-LD (1)
 
@@ -147,37 +190,52 @@ Postman and Open Collection request collections.
 - [OpenRouter Chat Models API](https://apis.io/collections/openrouter/postman-openrouter-models-api/)
 - [OpenRouter Chat Providers API](https://apis.io/collections/openrouter/postman-openrouter-providers-api/)
 
-#### Governance rules (1)
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [OpenRouter Chat Completions Api Phrasing Overlay](https://apis.io/overlays/openrouter/openrouter-chat-completions-api-phrasing-overlay/)
+- [OpenRouter Completions Api Phrasing Overlay](https://apis.io/overlays/openrouter/openrouter-completions-api-phrasing-overlay/)
+- [OpenRouter Credits Api Phrasing Overlay](https://apis.io/overlays/openrouter/openrouter-credits-api-phrasing-overlay/)
+- [OpenRouter Generation Api Phrasing Overlay](https://apis.io/overlays/openrouter/openrouter-generation-api-phrasing-overlay/)
+- [OpenRouter Keys Api Phrasing Overlay](https://apis.io/overlays/openrouter/openrouter-keys-api-phrasing-overlay/)
+- [OpenRouter Models Api Certification Overlay](https://apis.io/overlays/openrouter/openrouter-models-api-certification-overlay/)
+- [OpenRouter Models Api Phrasing Overlay](https://apis.io/overlays/openrouter/openrouter-models-api-phrasing-overlay/)
+- [OpenRouter Providers Api Phrasing Overlay](https://apis.io/overlays/openrouter/openrouter-providers-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [OpenRouter — jsonschema rules](https://apis.io/rules/openrouter/openrouter-jsonschema-spectral-rules/)
+- [OpenRouter API Rules](https://apis.io/rules/openrouter/openrouter-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Openrouter Authentication](https://apis.io/security/openrouter/openrouter-authentication/)
-- [Openrouter Domain Security](https://apis.io/security/openrouter/openrouter-domain-security/)
-- [Openrouter Trust Center](https://apis.io/security/openrouter/openrouter-trust-center/)
+- [OpenRouter Authentication](https://apis.io/security/openrouter/openrouter-authentication/)
+- [OpenRouter Domain Security](https://apis.io/security/openrouter/openrouter-domain-security/)
+- [OpenRouter Trust Center](https://apis.io/security/openrouter/openrouter-trust-center/)
+- [OpenRouter Vulnerability Disclosure](https://apis.io/security/openrouter/openrouter-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Openrouter Plans Pricing](https://apis.io/plans/openrouter/openrouter-plans-pricing/)
+- [OpenRouter Plans Pricing](https://apis.io/plans/openrouter/openrouter-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Openrouter Rate Limits](https://apis.io/rate-limits/openrouter/openrouter-rate-limits/)
+- [OpenRouter Rate Limits](https://apis.io/rate-limits/openrouter/openrouter-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Openrouter Finops](https://apis.io/finops/openrouter/openrouter-finops/)
+- [OpenRouter Finops](https://apis.io/finops/openrouter/openrouter-finops/)
 
 ## Where to find this API
 
@@ -186,9 +244,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://openrouter.ai/)
 - [Documentation](https://openrouter.ai/docs/api/reference/overview)
 - [Getting started](https://openrouter.ai/docs/quickstart)
+- [API reference](https://openrouter.ai/docs/api_reference/overview)
 - [Pricing](https://openrouter.ai/models?fmt=table)
 - [Support](https://openrouter.ai/support)
+- [Changelog](https://openrouter.ai/docs/guides/ori/changelog)
 - [Blog](https://openrouter.ai/announcements)
+- [Compliance](https://trust.openrouter.ai/)
 - [Terms of service](https://openrouter.ai/terms)
 - [Privacy policy](https://openrouter.ai/privacy)
 - [GitHub](https://github.com/OpenRouterTeam)
@@ -196,18 +257,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 47.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 56.7** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.7 |
-| Contract quality | 61.0 |
+| Contract quality | 68.4 |
 | Contract governance | 9.8 |
-| Operational transparency | 28.9 |
-| Developer ergonomics | 48.8 |
-| Access clarity | 47.4 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 58.3 |
+| Access clarity | 78.7 |
 
-**Agent readiness 46.9** — agent-ready (gated down from agent-native)
+**Agent readiness 46.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -232,8 +293,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 27.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 21.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/openrouter/](https://apis.io/providers/openrouter/).
 
