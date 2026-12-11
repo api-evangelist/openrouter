@@ -72,7 +72,7 @@ OpenRouter is an API platform that provides unified access to multiple AI langua
 
 Everything profiled for OpenRouter is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/openrouter/](https://apis.io/providers/openrouter/)** — or go straight to one of the APIs or properties below.
 
-### APIs (44)
+### APIs (45)
 
 - [OpenRouter Completions API](https://apis.io/apis/openrouter/openrouter-completions-api/) — Legacy completions endpoint.
 - [OpenRouter Credits API](https://apis.io/apis/openrouter/openrouter-credits-api/) — Account credit balance and usage.
@@ -117,7 +117,8 @@ Everything profiled for OpenRouter is published on APIs.io rather than in this r
 - [OpenRouter Vault API](https://apis.io/apis/openrouter/openrouter-vault-api/) — Store host-bound secrets for a workspace or for one intern. Scope is selected by the API key. Responses return metadata only, never secret values. See…
 - [OpenRouter Video Generation API](https://apis.io/apis/openrouter/openrouter-video-generation-api/) — Video Generation endpoints
 - [OpenRouter Workspaces API](https://apis.io/apis/openrouter/openrouter-workspaces-api/) — Workspaces endpoints
-- [OpenRouter Chat Completions API](https://apis.io/apis/openrouter/openrouter-chat-completions-api/) — Chat completion endpoints (OpenAI-compatible).
+- [OpenRouter Provider Routing API](https://apis.io/apis/openrouter/openrouter-provider-routing-api/) — Manage provider routing configurations for a workspace. Configure provider order, traffic splits, and request override rules. Authenticate with a management…
+- [OpenRouter Chat Completions API](https://apis.io/apis/openrouter/openrouter-chat-completions-api/) — Chat completion endpoints
 
 ### Published properties
 
